@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Olá Vue.js</title>
+  <script src="https://unpkg.com/vue@3"></script>
+</head>
+<body>
+  <div id="app">
+    <h1>{{ mensagem }}</h1>
+    <button @click="mudarMensagem">Clique para mudar</button>
+  </div>
+
+  <script>
+    const { createApp } = Vue;
+
+    createApp({
+      data() {
+        return {
+          mensagem: 'Olá, Vue.js!'
+        };
+      },
+      methods: {
+        mudarMensagem() {
+          this.mensagem = 'Você clicou no botão!';
+        }
+      }
+    }).mount('#app');
+  </script>
+</body>
+</html>
+
